@@ -1,0 +1,15 @@
+{
+    "name": "kkatekollfield/composer-homework",
+    "description": "Домашнее задание по Composer",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Kate Kollfield",
+            "email": "katerina-couk@mail.ru"
+        }
+    ],
+    "require-dev": {
+        "psr/log": "^3.0"
+    }
+}
